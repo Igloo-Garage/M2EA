@@ -7,8 +7,17 @@ A native, bare-metal **Sega Model 2 / 2A-CRX / 2B-CRX / 2C-CRX** arcade emulator
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Igloo-Garage)
 [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/igloogarage)
 
-> **Latest Release:** `v0.6.3.3` · **Android 7.0+** (`arm64-v8a` & `armeabi-v7a`) · **70 Playable ROM Sets** across **4 Arcade Boards** · **57.5 Hz** Locked Frame Pacing
+> **Latest Release:** `v0.6.3.6` · **Android 7.0+** (`arm64-v8a` & `armeabi-v7a`) · **70 Playable ROM Sets** across **4 Arcade Boards** · **57.5 Hz** Locked Frame Pacing
 
+---
+
+## 🆕 What's New in 0.6.3.6
+
+- **Export / Import Backup:** New option in **ROM SOURCE** saves your save states, NVRAM, settings, and pad layouts to a single `.zip` and restores them cleanly after a reinstall.
+- **Keep App Data on Uninstall:** Uninstalling M2EA now offers to retain your app data.
+- **Gunblade NY (Score Attack):** Fixed the blue text at the top of the screen and the looping score sound.
+- **High-Refresh Displays:** Smoother frame pacing on high-refresh-rate phones, eliminating periodic hitches.
+- **Audio Stability:** Fixed brief music dropouts on fast phones.
 ---
 
 ## ✨ Highlights

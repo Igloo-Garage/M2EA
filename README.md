@@ -1,6 +1,6 @@
 # M2EA — Sega Model 2 Arcade Emulator for Android
 
-A native, bare-metal **Sega Model 2 / 2A-CRX / 2B-CRX / 2C-CRX** arcade emulator engineered for Android. Free, no ads, zero frameskip.
+A native, bare-metal **Sega Model 2 / 2A-CRX / 2B-CRX / 2C-CRX** arcade emulator engineered for Android. Free, no ads, zero frameskip. Heavily optimized for low- and mid-range Android devices — the Samsung Galaxy S6 runs smoothly at 2× internal resolution.
 
 [![Get it on Google Play](https://img.shields.io/badge/Google_Play-Download_M2EA-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.rexsprolab.m2ea)
 [![Official Website](https://img.shields.io/badge/Website-Full_Docs_%26_Game_List-111318?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.rexsprolab.com/projects/m2ea)
@@ -51,9 +51,9 @@ A native, bare-metal **Sega Model 2 / 2A-CRX / 2B-CRX / 2C-CRX** arcade emulator
 |:---:|:---:|
 | ![Daytona USA](screenshots/Daytona%20USA.webp) | ![Manx TT Superbike](screenshots/Manx%20TT%20Superbike.webp) |
 
-| Super GT 24 | Rail Chase 2 |
+| Super GT 24 | |
 |:---:|:---:|
-| ![Super GT 24](screenshots/Super%20GT%2024.webp) | ![Rail Chase 2](screenshots/Rail%20Chase%202.webp) |
+| ![Super GT 24](screenshots/Super%20GT%2024.webp) | |
 
 ### 🥋 Fighting
 
@@ -71,9 +71,9 @@ A native, bare-metal **Sega Model 2 / 2A-CRX / 2B-CRX / 2C-CRX** arcade emulator
 |:---:|:---:|
 | ![The House of the Dead](screenshots/The%20House%20of%20the%20Dead.webp) | ![Dynamite Cop](screenshots/Dynamite%20Cop.webp) |
 
-| Air Walkers | |
+| Air Walkers | Rail Chase 2 |
 |:---:|:---:|
-| ![Air Walkers](screenshots/Air%20Walkers.webp) | |
+| ![Air Walkers](screenshots/Air%20Walkers.webp) | ![Rail Chase 2](screenshots/Rail%20Chase%202.webp) |
 
 ---
 

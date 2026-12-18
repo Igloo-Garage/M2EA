@@ -35,6 +35,48 @@ A native, bare-metal **Sega Model 2 / 2A-CRX / 2B-CRX / 2C-CRX** arcade emulator
 
 ---
 
+## 📸 Screenshots
+
+### 16:9 Widescreen vs 4:3
+
+<p align="center">
+  <img src="screenshots/16-9%20vs%204-3.webp" alt="M2EA 16:9 Hor+ widescreen compared with 4:3" width="420">
+</p>
+
+<p align="center"><sub>True Hor+ 16:9 widescreen (top) vs native 4:3 (bottom) — the 3D field of view widens without stretching the HUD or light-gun aiming.</sub></p>
+
+### 🏎️ Racing
+
+| Daytona USA | Manx TT Superbike |
+|:---:|:---:|
+| ![Daytona USA](screenshots/Daytona%20USA.webp) | ![Manx TT Superbike](screenshots/Manx%20TT%20Superbike.webp) |
+
+| Super GT 24 | Rail Chase 2 |
+|:---:|:---:|
+| ![Super GT 24](screenshots/Super%20GT%2024.webp) | ![Rail Chase 2](screenshots/Rail%20Chase%202.webp) |
+
+### 🥋 Fighting
+
+| Virtua Fighter 2 | Fighting Vipers |
+|:---:|:---:|
+| ![Virtua Fighter 2](screenshots/Virtua%20Fighter%202.webp) | ![Fighting Vipers](screenshots/Fighting%20Vipers.webp) |
+
+| Last Bronx | Sonic the Fighters |
+|:---:|:---:|
+| ![Last Bronx](screenshots/Last%20Bronx.webp) | ![Sonic the Fighters](screenshots/Sonic%20the%20Fighters.webp) |
+
+### 🎯 Action & Light-Gun
+
+| The House of the Dead | Dynamite Cop |
+|:---:|:---:|
+| ![The House of the Dead](screenshots/The%20House%20of%20the%20Dead.webp) | ![Dynamite Cop](screenshots/Dynamite%20Cop.webp) |
+
+| Air Walkers | |
+|:---:|:---:|
+| ![Air Walkers](screenshots/Air%20Walkers.webp) | |
+
+---
+
 ## 🚀 Quick Start
 
 1. Download **M2EA** from [Google Play](https://play.google.com/store/apps/details?id=com.rexsprolab.m2ea).

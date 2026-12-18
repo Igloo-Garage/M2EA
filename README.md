@@ -43,7 +43,7 @@ A native, bare-metal **Sega Model 2 / 2A-CRX / 2B-CRX / 2C-CRX** arcade emulator
   <img src="screenshots/16-9%20vs%204-3.webp" alt="M2EA 16:9 Hor+ widescreen compared with 4:3" width="420">
 </p>
 
-<p align="center"><sub>True Hor+ 16:9 widescreen (top) vs native 4:3 (bottom) — the 3D field of view widens without stretching the HUD or light-gun aiming.</sub></p>
+<p align="center"><sub>True Hor+ 16:9 widescreen (top) vs native 4:3 (bottom) — the 3D field of view widens without stretching</sub></p>
 
 ### 🏎️ Racing
 

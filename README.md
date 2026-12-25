@@ -1,4 +1,4 @@
-# M2EA — Sega Model 2 Arcade Emulator for Android
+# M2EA — High-Performance Sega Model 2 Emulator for Android  
 
 A native, bare-metal **Sega Model 2 / 2A-CRX / 2B-CRX / 2C-CRX** arcade emulator engineered for Android. Free, no ads, zero frameskip. Heavily optimized for low- and mid-range Android devices — the Samsung Galaxy S6 runs smoothly at 2× internal resolution.
 
